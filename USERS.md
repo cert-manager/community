@@ -20,6 +20,7 @@ We'd love for you to share your cert-manager story with the world!
 | [<img src="https://github.com/cert-manager/community/assets/42113979/9cf14a53-7600-4652-ac81-b4ed91192cc4" alt="Metal³" width="100"> ](https://metal3.io/) | Securing webhooks and internal workloads | [metal3.io](https://metal3.io/) |
 | [<img src="https://github.com/cert-manager/community/assets/42113979/cac4fc1c-783f-4678-b73c-5afbb628553c" alt="SenseLabs" width="100">](https://senselabs.de) | Generating certificates and securing Ingresses | [SenseLabs](https://senselabs.de) |
 | [<img src="https://github.com/cert-manager/community/assets/42113979/5ad2117b-2a05-4c78-98e2-593b055689c6" alt="Syself" width="100">](https://syself.com) | Securing webhooks and internal workloads | [Syself](https://syself.com) |
+| [<img src="https://todea.co.kr/Logo.svg" alt="Todea" width="100"> ](https://todea.co.kr/) | Securing ingresses | |
 
 ## Individuals
 
